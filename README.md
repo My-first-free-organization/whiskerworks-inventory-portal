@@ -1,2 +1,8 @@
 # whiskerworks-inventory-portal
-WhiskerWorks inventory portal: part of the cat-commerce platform
+
+Owns the **inventory** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```

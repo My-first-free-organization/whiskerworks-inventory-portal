@@ -9,7 +9,7 @@ export interface CatTreeRequest {
 
 export class CatTreeService {
   private readonly log = new Logger('cat-tree');
-  private readonly maxRetries = 4;
+  private readonly maxRetries = 6;
 
   async handle(req: CatTreeRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
